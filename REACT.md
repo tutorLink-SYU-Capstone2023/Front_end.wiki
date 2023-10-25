@@ -31,3 +31,10 @@ Virtual DOM 을 사용하여 UI를 빠르게 랜더링한다
 5.웹의 궁극적 지향점과는 다소 동떨어져있다.
 a. 웹의 핵심: 모든 것을 streaming하며, 페이지들은 HTML 태그들을 내포하고 가벼운 response만 브라우징한다.
 b. 리액트: 사이트에 필요한 자바스크립트를 처음에는 공백 페이지를 띄우며 다운로드 한다. 한번 다운로드 한 이후에는 다시 리소스를 다운하지 않아도 되지만, 처음 보이는 것이 없다는 것이 streaming 과의 차이이다.
+
+### REFERENCE
+React [공식 문서](https://ko.reactjs.org/)
+안경잡이개발자, [코드팬을 이용한 React 개발환경 구축하기](https://ndb796.tistory.com/203?category=1029507)
+Choi su min, [리액트 단점, 사용하면 안되는 이유](https://sumini.dev/trans/000-stop-using-react/)
+생활코딩, [React-4 npm을 이용해서 create react app 설치](https://www.youtube.com/watch?v=nvRlr_qPfBc&list=PLuHgQVnccGMCRv6f8H9K5Xwsdyg4sFSdi&index=6)
+벨로퍼트와 함께하는 모던 리액트, [1.리액트는 어쩌다 만들어졌을까?](https://react.vlpt.us/basic/01-concept.html)
