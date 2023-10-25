@@ -1,1 +1,1 @@
-Welcome to the Front_end wiki!
+이 페이지는 튜터링크 프로젝트를 진행하며 배우는 것들을 정리합니다.
